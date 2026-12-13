@@ -1,0 +1,17 @@
+{
+  "project": "DemoProject",
+  "timeline": "DemoTimeline",
+  "fps": 24,
+  "clips": [
+    {
+      "media_id": "intro",
+      "start": 0,
+      "end": 23
+    },
+    {
+      "media_id": "detail",
+      "start": 10,
+      "end": 57
+    }
+  ]
+}

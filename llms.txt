@@ -1,0 +1,18 @@
+# UnlimitedBD Resolve Timeline Builder
+
+> Build a deterministic Resolve edit decision list from explicit media IDs and append bounded source frame ranges into a new scratch timeline.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Ordered source media IDs, inclusive start/end frames and frame rate; optional existing Media Pool objects supplied by a trusted caller.
+
+Outputs: Exact planned durations, record offsets, and optional new Resolve timeline with clip append results.
+
+Limits: Library adapter requires a trusted caller to map media IDs to actual Resolve MediaPoolItem objects. Explicit new timeline only, exact current project name and no duplicate timeline name. Does not add transitions, retime, delete, or alter existing timelines. Partial failures may leave a new incomplete timeline for inspection. No production editing in tests.
